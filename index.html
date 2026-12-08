@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header class="header">    
+         <!-- Logo (left) -->    
+           <div class="logo">
+            Elite<span>Studio</span></div>     
+            <!-- Desktop navigation (center) --> 
+                 <nav class="desktop-nav">     
+                      <ul>        
+                         <li><a href="#home">Home</a></li>  
+                         <li><a href="portfolio.html">Portfolio</a></li>       
+                         <li><a href="#about">About</a></li>        
+                           <li><a href="#skills">Services</a></li>      
+                            <li><a href="#contact">Contact</a></li>      
+                      </ul>     
+                 </nav> 
+                 <!-- Right controls (toggle + hamburger) -->     
+                  <div class="controls">       <!-- Toggle button (theme demo) -->       
+                    <button class="toggle-btn" id="toggleBtn">🌙 Dark</button>       
+                     <!-- Hamburger button (mobile only) -->      
+                       <button class="hamburger" id="hamburgerBtn" aria-label="Menu">      
+                           <span></span>         
+                           <span></span>         
+                           <span></span>   
+                    </button>    
+                 </div>     
+                            
+                            <!-- Mobile menu (dropdown) -->   
+                              <nav class="mobile-menu" id="mobileMenu">     
+                                  <ul>         
+                                    <li><a href="#home">Home</a></li> 
+                                    <li><a href="portfolio.html">Portfolio</a></li>       
+                                    <li><a href="#about">About</a></li>     
+                                    <li><a href="#skills">Services</a></li>       
+                                    <li><a href="#contact">Contact</a></li>      
+                                  </ul>     
+                              </nav>   
+                        </header> 
+
+             <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">
+                <span></span> HELLO, WELCOME TO MY PORTFOLIO
+            </p>
+
+            <h1>
+                I'm a <span>Web Developer</span>
+                Creating Digital Experiences.
+            </h1>
+
+            <p class="hero-description">
+                I build beautiful, responsive and user-friendly
+                websites that bring ideas to life through code
+                and creativity.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+                    View My Work ↗
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Contact Me
+                </a>
+
+            </div>
+
+            <div class="social-links">
+                <a href="#">GitHub ↗</a>
+                <a href="#">LinkedIn ↗</a>
+                <a href="#">Instagram ↗</a>
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE IMAGE -->
+         
+        <div class="hero-image">
+
+            <div class="image-background"></div>
+
+            <img
+                src="img/logo.jpeg"
+                alt="Developer profile photo"
+            >
+
+            <div class="floating-card">
+                <span>✦</span>
+                Frontend Developer
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <div class="section-heading">
+            <p>01 / ABOUT ME</p>
+            <h2>Turning Ideas Into <span>Reality.</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <p>
+                I'm a passionate web developer who enjoys creating
+                modern and interactive websites. I love transforming
+                ideas into digital experiences through clean code,
+                creative thinking and attention to detail.
+            </p>
+
+            <p>
+                My goal is to build websites that not only look
+                beautiful but also provide excellent user experiences
+                across different devices.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="skills section" id="skills">
+
+        <div class="section-heading">
+            <p>02 / MY EXPERTISE</p>
+            <h2>My Technical <span>Skills.</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML5</h3>
+                <p>Building structured web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS3</h3>
+                <p>Creating beautiful website designs.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Adding interactive website features.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📱</div>
+                <h3>Responsive Design</h3>
+                <p>Making websites work on all devices.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+
+        <div class="section-heading">
+            <p>03 / MY PORTFOLIO</p>
+            <h2>Featured <span>Projects.</span></h2>
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <div class="project-image">
+                    <img
+                        src="https://placehold.co/600x350/f9e8dd/333333?text=Business+Website"
+                        alt="Business website project"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <p>01 / WEB DEVELOPMENT</p>
+                    <h3>Business Website</h3>
+                    <a href="#">View Project ↗</a>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-image">
+                    <img
+                        src="https://placehold.co/600x350/eee7df/333333?text=Portfolio+Website"
+                        alt="Portfolio website project"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <p>02 / WEB DESIGN</p>
+                    <h3>Personal Portfolio</h3>
+                    <a href="#">View Project ↗</a>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-image">
+                    <img
+                        src="https://placehold.co/600x350/f5e5db/333333?text=Landing+Page"
+                        alt="Landing page project"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <p>03 / FRONTEND DEVELOPMENT</p>
+                    <h3>Creative Landing Page</h3>
+                    <a href="#">View Project ↗</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+
+        <p>04 / CONTACT ME</p>
+
+        <h2>
+            Have a Project in Mind?
+            <span>Let's Build It.</span>
+        </h2>
+
+        <p>
+            I'm always open to discussing new projects
+            and creative opportunities.
+        </p>
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=toluwaniade26@gmail.com" class="primary-btn">
+            Get In Touch ↗
+        </a>
+
+    </section>
+
+
+    
+
+    
+
+  </main>
+
+
+
+
+
+
+               
+        
+        
+        
+        
+        
+                        <!-- ===== FOOTER ===== -->   
+         <footer class="footer">     
+            <div class="footer-inner">        
+                <!-- Column 1: About -->       
+                 <div class="footer-col about">         
+                    <h3>About Us</h3>         
+                    <p>           We build simple, clean websites that help students learn HTML and CSS.           Every example is made to be easy to read and understand.         </p>       
+                </div>       
+                <!-- Column 2: Links -->       
+                 <div class="footer-col">         
+                    <h3>Quick Links</h3>         
+                    <ul>           
+                        <li><a href="#">Home</a></li>           
+                        <li><a href="#">About</a></li>          
+                        <li><a href="#">Services</a></li>          
+                        <li><a href="#">Contact</a></li>        
+                     </ul>       
+                    </div>       
+                     <!-- Column 3: Resources -->       
+            <div class="footer-col">      
+                <h3>Resources</h3>         
+                <ul>           
+                    <li><a href="#">HTML Tutorial</a></li>           
+                    <li><a href="#">CSS Tutorial</a></li>           
+                    <li><a href="#">JavaScript</a></li>          
+                     <li><a href="#">FAQ</a></li>         
+                </ul>       
+            </div>        
+            <!-- Column 4: Contact -->       
+             <div class="footer-col">         
+                <h3>Contact</h3>         
+                <ul>           
+                    <li>📍 123 Main Street</li>           
+                    <li>📧 hello@mysite.com</li>           
+                    <li>📞 (555) 123-4567</li>         
+                </ul>       
+            </div>      
+        </div>      
+        <!-- Bottom bar: copyright + social -->     
+         <div class="footer-bottom">       
+            <p>© 2025 MySite. All rights reserved.</p>       
+            <div class="footer-social">         
+                <a href="#">Facebook</a>         
+                <a href="#">Twitter</a>         
+                <a href="#">Instagram</a>       
+            </div>     
+        </div>   
+    </footer>     
+    
+     <!-- ===== FLOATING ACTION BUTTON (FAB) ===== -->   
+      <div class="fab-container" id="fabContainer">     
+        <!-- Small action buttons -->     
+         <a href="https://wa.me/1234567890" target="_blank" class="fab-option whatsapp" aria-label="Chat on WhatsApp">
+
+         </a>
+         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+         alt="WhatsApp"
+         width="35"
+         height="35">   
+            <span class="label">WhatsApp</span> 
+                
+        </a>     
+        <a href="https://instagram.com/yourhandle" target="_blank" class="fab-option instagram" aria-label="Visit Instagram">       📸      
+            <span class="label">Instagram</span>     </a>      
+        <!-- Main circle button -->     
+        <button class="fab-main" id="fabMain" aria-label="Open contact options">+</button>   
+    </div> 
+                        
+
+    <script>
+        // Get elements     
+    const hamburgerBtn = document.getElementById('hamburgerBtn');     
+    const mobileMenu = document.getElementById('mobileMenu');     
+    const toggleBtn = document.getElementById('toggleBtn');      
+// --- 1. HAMBURGER TOGGLE ---     
+    hamburgerBtn.addEventListener('click', function() {       
+// Toggle the 'active' class on the hamburger (changes icon to X)       
+    hamburgerBtn.classList.toggle('active');              
+// Toggle the 'open' class on the mobile menu (shows/hides it)       
+    mobileMenu.classList.toggle('open');     });      
+// --- 2. TOGGLE BUTTON (visual only) ---     
+    toggleBtn.addEventListener('click', function() {       
+// Toggle active class for styling       
+    toggleBtn.classList.toggle('active');              
+// Change the text/icon just for fun       
+    if (toggleBtn.classList.contains('active')) {         
+    toggleBtn.textContent = '☀️ Light';      
+    } 
+    else {         toggleBtn.textContent = '🌙 Dark';       
+
+    }     });      
+    // --- 3. CLOSE MOBILE MENU WHEN A LINK IS CLICKED ---     
+        const mobileLinks = mobileMenu.querySelectorAll('a');     
+    mobileLinks.forEach(function(link) {       
+        link.addEventListener('click', function() { 
+        hamburgerBtn.classList.remove('active'); 
+        mobileMenu.classList.remove('open'); }); }); 
+// --- 4. CLOSE MOBILE MENU ON WINDOW RESIZE TO DESKTOP --- 
+    window.addEventListener('resize', function() { 
+        if (window.innerWidth >= 768) 
+            { hamburgerBtn.classList.remove('active'); 
+            mobileMenu.classList.remove('open'); } });
+
+    // Close FAB when clicking outside of it 
+        document.addEventListener('click', function(event) 
+        { if (!fabContainer.contains(event.target)) 
+    { fabContainer.classList.remove('open'); 
+     fabMain.classList.remove('open');
+     } 
+    }); 
+    </script>
+</body>
+</html>
